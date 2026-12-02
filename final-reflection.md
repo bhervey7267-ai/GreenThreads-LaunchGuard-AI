@@ -27,4 +27,4 @@ AI should support management decisions, not replace them. The Operations Manager
 This project taught me that a useful AI assistant needs more than the ability to generate answers. It must use reliable information, recognize its limitations, communicate uncertainty, and support responsible business decisions.
 
 ## GitHub Repository
-[INSERT YOUR GITHUB REPOSITORY LINK HERE]
+[bhervey7267-ai/GreenThreads-LaunchGuard-AI](https://github.com/bhervey7267-ai/GreenThreads-LaunchGuard-AI) 
